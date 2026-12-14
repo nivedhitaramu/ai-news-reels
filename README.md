@@ -6,7 +6,7 @@ a hook in the first 3 seconds and a call to action at the end. Built for the
 
 ## 🎬 Videos
 
-**Google Drive folder (all videos):** DRIVE_LINK_HERE
+**Google Drive folder (all videos):** [AI News Reels on Google Drive](https://drive.google.com/drive/folders/1NEESacgxRpJr5uP1RKmlpL3bSiOcxUZr)
 
 | Reel | Type | Length | Stories | Direct link |
 |---|---|---|---|---|
