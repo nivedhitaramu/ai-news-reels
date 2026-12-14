@@ -1,0 +1,28 @@
+{
+  "name": "reel2_byte_character",
+  "style": "character",
+  "topic": "Google's Search agent + China's robot export licences (character: Byte)",
+  "character": "Byte - original mascot robot: glossy pearl-white round body, dark visor face with big glowing cyan eyes, gold antenna with a glowing magenta tip, floating hands",
+  "voice": {"model": "seed_audio (Higgsfield)", "voice": "Holden (preset)", "speech_rate": 18},
+  "image_model": "nano_banana_2_1 (Higgsfield), 9:16, 1k; scene 2 uses scene 1 as image reference for consistency",
+  "video_model": "grok_video_v15_lite (Higgsfield), 9:16, 720p, start_image = scene still",
+  "fixes": {"even": "And"},
+  "scenes": [
+    {"kicker": "BREAKING  ·  SEARCH BY 2027", "head": "GOOGLE'S AI AGENT",
+     "say": "Google wants Search to do things for you! An internal memo plans a personal AI agent for Search by 2027, one that acts on your behalf.",
+     "image_prompt": "Vertical 9:16 3D animated film still, Pixar-quality render. An original cute mascot robot named Byte: small round glossy pearl-white body, a dark glass visor face with two big expressive glowing cyan eyes shaped like rounded rectangles, a tiny gold antenna with a glowing magenta tip, little floating hands, hovering slightly above the ground. Byte stands excitedly on a giant glowing futuristic search bar floating in a vibrant magenta, violet and cyan neon cyberspace, pointing up at swirling holographic app windows, maps, calendars and shopping icons orbiting around it. Rich saturated colors, volumetric light rays, dreamy bokeh, bright cheerful mood. Composition: Byte in the lower-middle third, empty glowing space in the top fifth. No text, no letters, no logos.",
+     "image": "https://d8j0ntlcm91z4.cloudfront.net/user_3N2yHMs2OCOMrx8vOVjesrurEW4/hf_20261207_111412_caf63419-4702-490c-8e42-1ae70f57f74f.png",
+     "prompt": "The cute glossy white robot Byte bounces happily on the glowing search bar, its cyan eyes blink and squint with joy, it points up and waves its little hands as the holographic app windows (maps, calendar, shopping, music) orbit faster around it and light up one by one. Sparkles and neon light streaks swirl, slow camera push-in, vibrant magenta, violet and cyan colors, smooth Pixar-style animation. No text.",
+     "clip_seconds": 9,
+     "vo": "https://d8j0ntlcm91z4.cloudfront.net/user_3N2yHMs2OCOMrx8vOVjesrurEW4/hf_20261207_111417_0cad7590-a721-485b-8999-ce7077f31aca.wav",
+     "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3N2yHMs2OCOMrx8vOVjesrurEW4/hf_20261207_111526_bcb72aa5-d823-43bf-8381-1d2e8129a335.mp4"},
+    {"kicker": "NEW RULE  ·  FROM DEC 29", "head": "ROBOT EXPORT RULES",
+     "say": "And from December 29th, China will need export licences for big four-legged robots. Humanoids are exempt. Follow for more!",
+     "image_prompt": "Vertical 9:16 3D animated film still, same Pixar-quality style and the exact same mascot robot Byte from the reference image. Now Byte hovers at a futuristic neon shipping port at night, holding a glowing holographic clipboard with a big stamp, looking surprised, next to a large sleek four-legged robot dog standing on a stack of shipping crates. Glowing gold and magenta checkpoint gate lights, cyan laser scan beams, cargo cranes in the background, rich saturated magenta, cyan, gold and violet palette, volumetric light, cinematic depth. No text, no letters, no logos, no flags.",
+     "image": "https://d8j0ntlcm91z4.cloudfront.net/user_3N2yHMs2OCOMrx8vOVjesrurEW4/hf_20261207_111500_49ad2301-96b5-48ad-be98-d7a07bbc0359.png",
+     "prompt": "The cute white robot Byte scans the big robot dog with its glowing holographic clipboard, a cyan laser beam sweeps over the robot dog, the robot dog tilts its head and wags its metal tail, Byte stamps the clipboard with a flash of gold light and gives a happy little bounce. Neon port lights flicker, cranes move slowly, gentle camera orbit, vibrant magenta, cyan and gold colors, smooth Pixar-style animation. No text.",
+     "clip_seconds": 7,
+     "vo": "https://d8j0ntlcm91z4.cloudfront.net/user_3N2yHMs2OCOMrx8vOVjesrurEW4/hf_20261207_111418_803c7376-2c51-4c23-bd85-fb5d04d4b79d.wav",
+     "clip": "https://d8j0ntlcm91z4.cloudfront.net/user_3N2yHMs2OCOMrx8vOVjesrurEW4/hf_20261207_111541_391fc0cd-b1a6-442c-be2b-d814c436b53e.mp4"}
+  ]
+}

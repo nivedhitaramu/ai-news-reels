@@ -1,0 +1,29 @@
+{
+  "name": "reel3_tara_host",
+  "topic": "Microsoft MAI-Transcribe-2.5 + DoorDash AI cost cut (human host: Tara, fictional)",
+  "portrait_model": "soul_2 (Higgsfield), 9:16, 2k",
+  "portrait": "https://d8j0ntlcm91z4.cloudfront.net/user_3N2yHMs2OCOMrx8vOVjesrurEW4/hf_20261207_112251_d8e199f4-7e0d-4526-a518-38158b0a24d1.png",
+  "kokoro_dir": "models",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "name_bar": "TARA",
+  "role_bar": "AI NEWS IN 30 SECONDS",
+  "lines": [
+    {"say": "Hi, I'm Tara, and this is your AI news in thirty seconds!",
+     "show": "Hi, I'm Tara, and this is your AI news in 30 seconds!"},
+    {"say": "Microsoft just released M A I Transcribe 2.5 in preview. It turns speech into text in sixty-five languages.",
+     "show": "Microsoft just released MAI-Transcribe 2.5 in preview. It turns speech into text in 65 languages."},
+    {"say": "And DoorDash cut the cost of its AI search by more than ninety-eight percent, just by separating fact-finding from the AI's reasoning.",
+     "show": "And DoorDash cut the cost of its AI search by more than 98 percent, just by separating fact-finding from the AI's reasoning."},
+    {"say": "Which one surprised you? Follow for more AI news!"}
+  ],
+  "heads": [
+    {"line": 1, "kicker": "01  ·  MICROSOFT", "head": "MAI-TRANSCRIBE-2.5"},
+    {"line": 2, "kicker": "02  ·  DOORDASH", "head": "AI COSTS SLASHED"},
+    {"line": 3, "kicker": "YOUR TAKE?", "head": "COMMENT BELOW"}
+  ],
+  "stats": [
+    {"line": 1, "big": "65", "label": "LANGUAGES", "delay": 2.2},
+    {"line": 2, "big": "-98%", "label": "SEARCH COST", "delay": 1.6}
+  ]
+}

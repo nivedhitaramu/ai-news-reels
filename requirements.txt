@@ -1,0 +1,4 @@
+faster-whisper>=1.0
+kokoro-onnx>=0.4      # only for the human-host reel
+soundfile>=0.12       # only for the human-host reel
+numpy
